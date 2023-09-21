@@ -1,10 +1,9 @@
 ---
 
 <div id="footer">
-  <p>Project Name: My Open Source Project</p>
+  <p>Project Name: NBA Stats</p>
   <p>License: MIT</p>
-  <p><a href="CONTRIBUTING.md">Contribution Guidelines</a></p>
-  <p>Maintainers: Alice, Bob</p>
-  <p><a href="https://github.com/my-opensource-project">GitHub Repository</a></p>
+  <p>Maintainers: Nikhil Prasad</p>
+  <p><a href="https://github.com/nprasad2077/nbaStats">GitHub Repository</a></p>
   <p>Version: 1.0.0</p>
 </div>
