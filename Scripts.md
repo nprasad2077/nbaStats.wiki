@@ -1,3 +1,3 @@
-## Activate Scripts
+## Activate Shell Environment
 
 `source venv/bin/activate`
