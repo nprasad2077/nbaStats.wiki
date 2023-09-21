@@ -7,3 +7,5 @@
   <p><a href="https://github.com/nprasad2077/nbaStats">GitHub Repository</a></p>
   <p>Version: 1.0.0</p>
 </div>
+
+---
